@@ -1,0 +1,5 @@
+SMALL SHOP STOCK REPORT
+Total products: 2
+Total stock units: 480
+Low-stock products: 1
+Recorded movements: 5
